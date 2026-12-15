@@ -1,1 +1,87 @@
-
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b46">
+<title>MY EARN HUB</title>
+<style>
+:root{--navy:#102b46;--blue:#1769aa;--bg:#f3f6fb;--ink:#172435;--muted:#68788b;--line:#e4eaf1;--green:#14865b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif}
+header{background:linear-gradient(125deg,#102b46,#174d76);color:white;padding:22px 18px 28px}
+.top{max-width:980px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-size:22px;font-weight:800;letter-spacing:.3px}.tag{font-size:12px;color:#d7e7f7;margin-top:3px}
+.pill{border:1px solid #ffffff55;border-radius:30px;padding:7px 11px;font-size:12px}
+main{max-width:980px;margin:-12px auto 40px;padding:0 14px}
+.hero{background:white;border-radius:18px;padding:20px;box-shadow:0 8px 25px #1c35500d}
+.hero h1{margin:0 0 6px;font-size:22px}.hero p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:15px 0}
+.stat{background:white;border:1px solid var(--line);border-radius:15px;padding:16px}
+.stat small{color:var(--muted);font-size:12px}.stat strong{display:block;font-size:23px;margin-top:6px}
+.section{background:white;border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+.section h2{font-size:17px;margin:0 0 13px}
+.tasks{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.task{border:1px solid var(--line);border-radius:13px;padding:14px}
+.task b{display:block;margin-bottom:5px}.task p{font-size:13px;color:var(--muted);margin:0 0 10px;line-height:1.5}
+button,select,input{font:inherit}button{border:0;background:var(--blue);color:white;border-radius:10px;padding:10px 14px;font-weight:650;cursor:pointer}
+button:disabled{opacity:.55;cursor:not-allowed}.secondary{background:#eaf2fa;color:#174d76}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1;min-width:130px}
+label{display:block;font-size:13px;font-weight:650;margin:10px 0 5px}
+input,select{width:100%;padding:11px;border:1px solid #d6e0eb;border-radius:10px;background:#fff;color:var(--ink)}
+.note{background:#fff8e8;border:1px solid #f3dfad;color:#72531b;border-radius:12px;padding:12px;font-size:13px;line-height:1.55}
+.status{font-size:12px;color:var(--green);font-weight:700}.foot{text-align:center;color:var(--muted);font-size:12px;padding:15px}
+#msg{font-size:13px;color:var(--green);margin-top:8px}
+@media(max-width:620px){.grid{grid-template-columns:1fr}.tasks{grid-template-columns:1fr}.hero h1{font-size:20px}.stat strong{font-size:21px}}
+</style>
+</head>
+<body>
+<header><div class="top"><div><div class="brand">MY EARN HUB</div><div class="tag">Learn • Explore • Earn</div></div><div class="pill">প্রাথমিক ডেমো</div></div></header>
+<main>
+<section class="hero">
+<h1>স্বাগতম, MY EARN HUB-এ 👋</h1>
+<p>দক্ষতা শিখুন, অনুমোদিত কাজ সম্পন্ন করুন এবং আপনার কাজের হিসাব এখানে দেখুন। নিরাপদ ও স্বচ্ছ আয়ের জন্য প্রতিটি কাজের শর্ত আগে পড়ুন।</p>
+</section>
+<div class="grid">
+<div class="stat"><small>ডেমো ব্যালেন্স</small><strong id="balance">৳০.০০</strong></div>
+<div class="stat"><small>সম্পন্ন কাজ</small><strong id="done">০</strong></div>
+<div class="stat"><small>উত্তোলনের অবস্থা</small><strong style="font-size:16px">অনুরোধ নেই</strong></div>
+</div>
+<section class="section">
+<h2>🧩 উপলভ্য কাজ</h2>
+<div class="tasks">
+<div class="task"><b>শিক্ষামূলক কুইজ</b><p>একটি ছোট সাধারণ জ্ঞান কুইজ সম্পন্ন করুন। এটি নমুনা কাজ।</p><button onclick="completeTask(this,5)">ডেমো কাজ সম্পন্ন (+৳৫)</button></div>
+<div class="task"><b>কনটেন্ট রিভিউ</b><p>একটি নমুনা লেখার বানান ও স্পষ্টতা যাচাই করুন।</p><button onclick="completeTask(this,8)">ডেমো কাজ সম্পন্ন (+৳৮)</button></div>
+<div class="task"><b>দক্ষতা শেখা</b><p>অনলাইন নিরাপত্তা সম্পর্কে সংক্ষিপ্ত পাঠ পড়ুন।</p><button onclick="completeTask(this,4)">ডেমো কাজ সম্পন্ন (+৳৪)</button></div>
+<div class="task"><b>রেফারেল তথ্য</b><p>রেফারেল প্রোগ্রাম চালুর আগে এর নিয়ম ও শর্ত প্রকাশ করা হবে।</p><button class="secondary" disabled>শিগগির আসছে</button></div>
+</div>
+</section>
+<section class="section">
+<h2>💸 টাকা তোলার অনুরোধ</h2>
+<div class="note">এটি শুধু ডিজাইন/প্রোটোটাইপ। এখানে জমা দেওয়া অনুরোধ বাস্তবে কোথাও পাঠানো হয় না এবং কোনো টাকা পরিশোধ হয় না। আসল পেমেন্ট চালুর আগে সার্ভার, পরিচয় যাচাই, হিসাবরক্ষণ ও পেমেন্ট প্রদানকারীর অনুমোদন লাগবে।</div>
+<form id="withdrawForm">
+<div class="row">
+<div><label for="method">পেমেন্ট পদ্ধতি</label><select id="method"><option>bKash</option><option>Nagad</option><option>Rocket</option><option>PayPal</option><option>Bank Transfer</option></select></div>
+<div><label for="account">ওয়ালেট/অ্যাকাউন্ট নম্বর</label><input id="account" placeholder="আপনার নম্বর বা অ্যাকাউন্ট" required></div>
+</div>
+<label for="amount">উত্তোলনের পরিমাণ (৳)</label><input id="amount" type="number" min="1" step="1" placeholder="যেমন ২০০" required>
+<button type="submit" style="margin-top:12px">ডেমো অনুরোধ তৈরি করুন</button><div id="msg" role="status"></div>
+</form>
+</section>
+<section class="section">
+<h2>📌 গুরুত্বপূর্ণ নিয়ম</h2>
+<ul style="padding-left:20px;color:#536477;font-size:13px;line-height:1.8;margin:0">
+<li>কোনো সদস্যকে বিজ্ঞাপনে ক্লিক বা কৃত্রিম ভিজিট তৈরি করতে বলা হবে না।</li>
+<li>শুধু বাস্তব, যাচাইযোগ্য কাজের জন্য পুরস্কার দেওয়া হবে।</li>
+<li>কাজের মূল্য, যোগ্যতা, অনুমোদন এবং উত্তোলনের ন্যূনতম সীমা প্রকাশ করতে হবে।</li>
+<li>গোপনীয়তা নীতি, ব্যবহারের শর্ত ও যোগাযোগের তথ্য প্রকাশের পর সদস্য নিবন্ধন চালু করা উচিত।</li>
+</ul>
+</section>
+<div class="foot">© 2026 MY EARN HUB • প্রাথমিক ফ্রন্টএন্ড ডেমো</div>
+</main>
+<script>
+let balance=0,done=0;
+const bn=n=>new Intl.NumberFormat('bn-BD',{maximumFractionDigits:2}).format(n);
+function completeTask(btn,amount){if(btn.disabled)return;balance+=amount;done++;document.getElementById('balance').textContent='৳'+bn(balance)+'.০০';document.getElementById('done').textContent=bn(done);btn.disabled=true;btn.textContent='ডেমো সম্পন্ন ✓';}
+document.getElementById('withdrawForm').addEventListener('submit',e=>{e.preventDefault();const amount=Number(document.getElementById('amount').value);const msg=document.getElementById('msg');if(!Number.isFinite(amount)||amount<=0){msg.textContent='সঠিক পরিমাণ লিখুন।';return;}if(amount>balance){msg.textContent='ডেমো ব্যালেন্সের চেয়ে বেশি অনুরোধ করা যাবে না।';return;}msg.textContent='ডেমো অনুরোধ দেখানো হয়েছে। এটি বাস্তব পেমেন্ট অনুরোধ নয়।';});
+</script>
+</body></html>
